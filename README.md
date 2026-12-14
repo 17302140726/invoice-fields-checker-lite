@@ -51,13 +51,16 @@ seller_vat / seller_tax_id, buyer_vat / buyer_tax_id, currency`.
 
 This Lite version ships fixed rule sets for US / EU / CN.
 
-**[Invoice Kit (Pro) → agentechip.com](https://agentechip.com)** adds:
+**[Invoice Data Entry Automation Kit (Pro, $29)](https://qiliang.gumroad.com/l/lzrtr)** adds:
 
 - Custom jurisdiction rule files (YAML)
 - VAT / GST rate tables + full tax recalculation
 - PDF invoice parsing (extract fields straight from PDFs)
 - Multi-currency normalization
 - Accountant-ready export formats
+
+Pair it with [Invoice Data Cleaner](https://qiliang.gumroad.com/l/gkphvf) ($19) for duplicate-charge &
+Stripe/Shopify export audits, or browse [all 65+ zero-dependency tools](https://qiliang.gumroad.com).
 
 ## License
 
